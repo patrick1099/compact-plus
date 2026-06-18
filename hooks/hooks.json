@@ -1,0 +1,30 @@
+{
+  "hooks": {
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"${CLAUDE_PLUGIN_ROOT}/scripts/compaction_state.py\" precompact",
+            "shell": "bash",
+            "timeout": 120,
+            "statusMessage": "归档上下文 / 兜底落盘"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"${CLAUDE_PLUGIN_ROOT}/scripts/compaction_state.py\" sessionstart",
+            "shell": "bash",
+            "timeout": 30,
+            "statusMessage": "恢复跨压缩状态"
+          }
+        ]
+      }
+    ]
+  }
+}

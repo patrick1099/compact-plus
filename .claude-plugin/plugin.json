@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "compact-plus",
+  "displayName": "Compact Plus",
+  "version": "0.2.0",
+  "description": "省钱优先:首次安装自举写入 autoCompactWindow=150000(到 ~150k 自动压);并作安全网,内置压缩(manual/auto)时归档 transcript + haiku 兜底 + 回注工作状态,不丢上下文。",
+  "author": { "name": "xu" },
+  "keywords": ["compaction", "context", "hooks", "state-persistence"]
+}

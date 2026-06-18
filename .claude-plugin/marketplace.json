@@ -1,0 +1,14 @@
+{
+  "name": "compact-plus",
+  "owner": { "name": "xu" },
+  "metadata": {
+    "description": "Claude Code 压缩增强插件"
+  },
+  "plugins": [
+    {
+      "name": "compact-plus",
+      "source": ".",
+      "description": "省钱优先 + 压缩不丢上下文:autoCompactWindow 自举 + PreCompact 归档 transcript + haiku 兜底 + SessionStart 回注工作状态"
+    }
+  ]
+}
